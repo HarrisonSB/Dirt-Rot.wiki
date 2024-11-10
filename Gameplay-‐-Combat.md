@@ -1,21 +1,24 @@
 # Player
 
-### Movement
+## Movement
 
 
-### Longsword
+## Longsword
 
 
-### Blessed Gauntlet
+## Blessed Gauntlet
 
 
-### Blood Hook
+## Blood Hook
 
 
-### God Blade
+## God Blade
 
 
 
 # Enemies
 
-### Rotten
+## Rotten
+
+
+## Armored Rotten
