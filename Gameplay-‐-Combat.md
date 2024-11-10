@@ -1,9 +1,12 @@
-# Player
+# PLAYER
 
 ## Movement
 
 
 ## Longsword
+
+
+## Mastery
 
 
 ## Blessed Gauntlet
@@ -15,8 +18,7 @@
 ## God Blade
 
 
-
-# Enemies
+# ENEMIES
 
 ## Rotten
 
