@@ -1,9 +1,36 @@
 # LEVELS
 
-### Corpse of the Overseer
+## Sewer
+
+### Loot
+Longsword (Late)
 
 
-### Hollow Mountain
+## Lumberk Streets
 
 
-### Sewer
+## Old Courts
+
+### Loot
+Blessed Gauntlet (Early)
+
+
+## Fort Sunset Ruins
+
+### Loot
+Zweihander (Early)
+
+
+## Rot Mountain
+
+### Loot
+Blood Hook (Early, Mountain Man boss fight)
+
+
+God Killer (Late)
+
+
+## Domain Apocalypse
+
+
+## Throne of All
